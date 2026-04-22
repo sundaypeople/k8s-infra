@@ -7,5 +7,5 @@ terraform {
   }
 }
 provider "sakuracloud" {
-  profile = "default"
+  profile = "k8s-test-infra"
 }
